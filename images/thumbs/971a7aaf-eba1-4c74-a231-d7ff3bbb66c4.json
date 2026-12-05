@@ -1,0 +1,163 @@
+{
+  "recipe": {
+    "id": "971a7aaf-eba1-4c74-a231-d7ff3bbb66c4",
+    "title": "Kuracie mäso na mede, škorici a zázvore",
+    "createdAt": "2026-12-05T21:32:29.623Z",
+    "description": null,
+    "prep_time_hours": 0,
+    "prep_time_minutes": 0,
+    "cook_time_hours": 0,
+    "cook_time_minutes": 0,
+    "total_time_hours": 0,
+    "total_time_minutes": 0
+  },
+  "ingredients": [
+    {
+      "id": "067751fb-fdf4-47f3-a710-828bdbf16263",
+      "text": "600 g kuracie mäso",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 0,
+      "category_id": null,
+      "description": "600 g kuracie mäso",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "c72f7bf2-f958-4901-b48b-6511f6533c9b",
+      "text": "2 ks cibuľa",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 1,
+      "category_id": null,
+      "description": "2 ks cibuľa",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "c17bcf13-1080-49eb-82a1-918125fc43e4",
+      "text": "cukor",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 2,
+      "category_id": null,
+      "description": "cukor",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "72ef0d87-5576-4fb7-a50b-4da44ebf32c2",
+      "text": "1 ČL škorica",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 3,
+      "category_id": null,
+      "description": "1 ČL škorica",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "0e9a2027-703a-4a70-ad52-6423c7b680ae",
+      "text": "2 PL med",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 4,
+      "category_id": null,
+      "description": "2 PL med",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "9bd82287-f879-4201-8edb-2a7292650c8c",
+      "text": "2 PL zázvor",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 5,
+      "category_id": null,
+      "description": "2 PL zázvor",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "079430a5-3baf-4782-add4-70ee096d6ca1",
+      "text": "3 PL sójová omáčka",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 6,
+      "category_id": null,
+      "description": "3 PL sójová omáčka",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "9a047076-4002-41a2-987b-b41645acca37",
+      "text": "1/2 ks citrón",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 7,
+      "category_id": null,
+      "description": "1/2 ks citrón",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    },
+    {
+      "id": "af7ee184-7948-4155-b773-a4c0cb00b206",
+      "text": "1 strúčik cesnaku",
+      "quantity": 0,
+      "quantity2": 0,
+      "sort_order": 8,
+      "category_id": null,
+      "description": "1 strúčik cesnaku",
+      "is_group_header": false,
+      "unit_of_measure": null,
+      "unit_of_measure_id": null
+    }
+  ],
+  "instructions": [
+    {
+      "id": "4d4d1737-ac05-447c-a644-2485ddecfc86",
+      "url": null,
+      "text": "Kuracie rezne osolíme, okoreníme a opečieme.",
+      "image_url": null,
+      "sort_order": 0,
+      "is_group_header": false
+    },
+    {
+      "id": "1120713c-15a0-4ecd-84d3-59e3678e0b7a",
+      "url": null,
+      "text": "Cibuľu nakrájame na koliečka a spolu s cukrom na oleji udusíme domäkka.",
+      "image_url": null,
+      "sort_order": 1,
+      "is_group_header": false
+    },
+    {
+      "id": "80dd6370-e0cb-4a93-8100-84eb57a7deb3",
+      "url": null,
+      "text": "Na menšej panvičke si roztopíme a zmiešame med, sójovú omáčku, škoricu, zázvor, šťavu z polky citróna a pretlačený cesnak.",
+      "image_url": null,
+      "sort_order": 2,
+      "is_group_header": false
+    },
+    {
+      "id": "f747878f-ce43-479c-ab1c-1d82e5b04d0e",
+      "url": null,
+      "text": "Mäso na tanieri prelejeme omáčkou, pridáme skaramelizovanú cibuľku a podávame s hranolkami.",
+      "image_url": null,
+      "sort_order": 3,
+      "is_group_header": false
+    }
+  ],
+  "collections": [
+    "Mäso",
+    "Hlavné jedlá"
+  ],
+  "imageFilename": "971a7aaf-eba1-4c74-a231-d7ff3bbb66c4.jpg"
+}
