@@ -2,18 +2,18 @@
   "recipe": {
     "id": "971a7aaf-eba1-4c74-a231-d7ff3bbb66c4",
     "title": "Kuracie mäso na mede, škorici a zázvore",
-    "createdAt": "2026-12-05T21:17:22.295Z",
+    "createdAt": "2026-12-05T21:38:35.587Z",
     "description": null,
     "prep_time_hours": 0,
-    "prep_time_minutes": 30,
+    "prep_time_minutes": 0,
     "cook_time_hours": 0,
     "cook_time_minutes": 0,
     "total_time_hours": 0,
-    "total_time_minutes": 30
+    "total_time_minutes": 0
   },
   "ingredients": [
     {
-      "id": "2670b353-8f1b-4e1e-abe6-0eceaf15fc5b",
+      "id": "e340a4ea-404c-40f1-b83a-4481a10f1fec",
       "text": "600 g kuracie mäso",
       "quantity": 0,
       "quantity2": 0,
@@ -25,7 +25,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "c252fd86-8550-46ab-a8b5-723eed1ba406",
+      "id": "3cdf4e4c-182c-427c-b3a8-62b028fd75f2",
       "text": "2 ks cibuľa",
       "quantity": 0,
       "quantity2": 0,
@@ -37,7 +37,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "55d9270b-b01e-44ca-afcb-a6d7827f3d7a",
+      "id": "1c07713f-b219-4032-9594-db8b43113d61",
       "text": "cukor",
       "quantity": 0,
       "quantity2": 0,
@@ -49,7 +49,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "30a29480-0bad-4d66-b8ef-dba731df9d4c",
+      "id": "27544f4e-0780-446c-8a55-d54b905805b6",
       "text": "1 ČL škorica",
       "quantity": 0,
       "quantity2": 0,
@@ -61,7 +61,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "92e1e263-d94f-4953-a4f0-76bc8037934a",
+      "id": "9936a469-3ec0-48c4-a4a5-7bb296e0e784",
       "text": "2 PL med",
       "quantity": 0,
       "quantity2": 0,
@@ -73,7 +73,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "92750676-d46a-44f6-a197-075c0bbf7727",
+      "id": "926630d8-b914-4200-9d1d-5053f0280ca8",
       "text": "2 PL zázvor",
       "quantity": 0,
       "quantity2": 0,
@@ -85,7 +85,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "76a970aa-974b-4795-8d72-86e458d873ec",
+      "id": "8e64b000-5211-4e67-857d-328c84047be9",
       "text": "3 PL sójová omáčka",
       "quantity": 0,
       "quantity2": 0,
@@ -97,7 +97,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "675da1bd-fc5a-42cd-90c0-cbee7843dc65",
+      "id": "c80a5f9d-9389-43e9-8f61-c1a9baa933ed",
       "text": "1/2 ks citrón",
       "quantity": 0,
       "quantity2": 0,
@@ -109,7 +109,7 @@
       "unit_of_measure_id": null
     },
     {
-      "id": "9d663919-359d-4d97-87aa-a22a659d1530",
+      "id": "f5ddeb76-dd48-4b16-9ac9-d1032a853377",
       "text": "1 strúčik cesnaku",
       "quantity": 0,
       "quantity2": 0,
@@ -123,7 +123,7 @@
   ],
   "instructions": [
     {
-      "id": "ce57e800-528c-4f7a-9288-f56f1d24a785",
+      "id": "a0130215-3279-4ad4-8a7b-c6bd0df64aaf",
       "url": null,
       "text": "Kuracie rezne osolíme, okoreníme a opečieme.",
       "image_url": null,
@@ -131,7 +131,7 @@
       "is_group_header": false
     },
     {
-      "id": "189a199e-fa1a-4934-81ff-85c42d9b76df",
+      "id": "5d579d26-5ca9-4e55-bc05-b6d33484c9f1",
       "url": null,
       "text": "Cibuľu nakrájame na koliečka a spolu s cukrom na oleji udusíme domäkka.",
       "image_url": null,
@@ -139,7 +139,7 @@
       "is_group_header": false
     },
     {
-      "id": "834790d5-9488-426b-8e11-3c03f75295be",
+      "id": "97f3409d-35a5-49ba-be8f-745a92e000db",
       "url": null,
       "text": "Na menšej panvičke si roztopíme a zmiešame med, sójovú omáčku, škoricu, zázvor, šťavu z polky citróna a pretlačený cesnak.",
       "image_url": null,
@@ -147,7 +147,7 @@
       "is_group_header": false
     },
     {
-      "id": "d61bc557-0928-458b-b504-e24d53cc9a6c",
+      "id": "e064da97-d2a9-46b0-aa3e-6f124f335b50",
       "url": null,
       "text": "Mäso na tanieri prelejeme omáčkou, pridáme skaramelizovanú cibuľku a podávame s hranolkami.",
       "image_url": null,
@@ -159,5 +159,5 @@
     "Mäso",
     "Hlavné jedlá"
   ],
-  "imageFilename": ""
+  "imageFilename": "971a7aaf-eba1-4c74-a231-d7ff3bbb66c4.png"
 }
